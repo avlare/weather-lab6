@@ -1,0 +1,50 @@
+.weather-card {
+  background: #ffffff;
+  border: 1px solid #e2d1da;
+  border-radius: 18px;
+  padding: 1.5rem 1.2rem;
+  width: 14rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.weather-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.weather-card h3 {
+  margin: 0.4rem 0 0.6rem;
+  color: #6c4b63;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.main-icon {
+  font-size: 3.8rem;
+  margin: 0.4rem 0;
+  color: #b85d89;
+}
+
+.temp {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #b0648e;
+  margin: 0.4rem 0 0.8rem;
+}
+
+.details {
+  font-size: 0.9rem;
+  color: #5e4a57;
+  line-height: 1.6;
+}
+
+.spacer {
+  display: inline-block;
+  width: 0.4rem;
+}
